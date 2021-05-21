@@ -8,6 +8,8 @@
   * https://youtu.be/CODE
   * https://www.youtube-nocookie.com/embed/CODE
 
+<img src="https://github.com/bares43/MarkdownView/blob/dev/Documentation/wiki/youtube_preview.png" width="320">
+
 ## Settings of YouTube preview
 
 * These options are not mandatory, however you can customize behavior of this feature.
