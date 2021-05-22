@@ -1,5 +1,5 @@
 ## Docs
 - [[Theme]]
-- [[Base styles]]
+- [[MarkdownStyle]]
 - [[List]]
 - [[Link]]
