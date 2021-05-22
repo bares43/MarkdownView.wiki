@@ -1,4 +1,8 @@
-# LinkStyle
+* This class describes behavior of links. `LinkStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]]
+
+# Tap handler
+
+# Autolinks
 
 # YouTubePreview
 * This feature can turns YouTube links to clickable preview of video
