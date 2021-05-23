@@ -11,7 +11,7 @@ public MarkdownTheme MarkdownTheme { get; set; }
 ```
 
 **XAML**
-* Don't forget to add `md` namespace
+* Don't forget to add `md` namespace.
 ```xml
 <ContentView xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" xmlns:md="clr-namespace:Xam.Forms.Markdown;assembly=Xam.Forms.Markdown">
     <md:MarkdownView Markdown="{Binding Content}" Theme="{Binding MarkdownTheme}" />
@@ -27,5 +27,5 @@ this.Content = view;
 ```
 
 # How this plugin works
-* Markdown is parsed using [Markdig](https://github.com/xoofx/markdig)
+* Markdown is parsed using [Markdig](https://github.com/xoofx/markdig).
 * This parsed elements are then rendered to native XF elements (`StackLayout`, `Label` etc.).
