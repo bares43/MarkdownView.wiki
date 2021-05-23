@@ -1,6 +1,6 @@
 # Link style
 * This class describes behavior of links.
-* `LinkStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]].
+* `LinkStyle` inherits from [[MarkdownStyle|Style#markdownstyle]].
 
 # Tap handler
 * There are two ways how the link can be open.
