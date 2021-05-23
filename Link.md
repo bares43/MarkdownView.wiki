@@ -1,6 +1,39 @@
 * This class describes behavior of links. `LinkStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]]
 
 # Tap handler
+* There are two ways how the link can be open.
+  * If user tap on block, where is only one link, this link opens directly.
+  * If user tap on black, whare is more links, action sheet is open and user can select one link.
+* Default texts in this action sheet are as follows: title is "Open link" and cancel button is "Cancel".
+  * It's possible to change these text using `theme.Link.OpenLinkSheetTitle` and `theme.Link.OpenLinkSheetCancel`
+  * If your app is multilingual, you can use you `Resources` as well
+```csharp
+theme.Link.OpenLinkSheetTitle = "Select link to open";
+theme.Link.OpenLinkSheetCancel = "Cancel this modal";
+
+// multilingual resources
+theme.Link.OpenLinkSheetTitle = Resources.AppResources.Markdown_OpenLinkSelector_Title;
+theme.Link.OpenLinkSheetCancel = Resources.AppResources.Markdown_OpenLinkSelector_Cancel;
+```
+<img src="https://github.com/bares43/MarkdownView/blob/dev/Documentation/wiki/link_actionsheet.png" width="320">
+
+## Custom tap handler
+* You can also use custom tap handler. This is callback which is called everytime when user tap on click (or block with more links).
+* Input parameter is collection of `LinkData` which is class holding `Link` (the url) and `Text` (text label of link)
+
+```csharp
+theme.Link.CustomTapHandler = (List<LinkData> links) =>
+{
+    // your custom logic how to open links
+};
+```
+
+```csharp
+theme.Link.CustomTapHandler = async (List<LinkData> links) =>
+{
+    // this method can also be async
+};
+```
 
 # Autolinks
 
