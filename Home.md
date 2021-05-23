@@ -1,5 +1,7 @@
 # Basic usage
 
+* You can customize the rendered markdown using theme. Check documenation to see what you can do.
+
 ## Using XAML
 
 **ViewModel**
