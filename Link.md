@@ -1,4 +1,6 @@
-* This class describes behavior of links. `LinkStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]]
+# Link style
+* This class describes behavior of links.
+* `LinkStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]].
 
 # Tap handler
 * There are two ways how the link can be open.
@@ -18,7 +20,7 @@ theme.Link.OpenLinkSheetCancel = Resources.AppResources.Markdown_OpenLinkSelecto
 <img src="https://github.com/bares43/MarkdownView/blob/dev/Documentation/wiki/link_actionsheet.png" width="320">
 
 ## Custom tap handler
-* You can also use custom tap handler. This is callback which is called everytime when user taps on click (or block with more links).
+* You can also use custom tap handler. This is callback which is called everytime when user taps on one link (or block with more links).
 * Input parameter is collection of `LinkData` which is class holding `Link` (the url) and `Text` (text label of link)
 
 ```csharp
@@ -36,6 +38,16 @@ theme.Link.CustomTapHandler = async (List<LinkData> links) =>
 ```
 
 # Autolinks
+* Autolinks extension can parse every url in text to clickable link
+* See [official documentation](https://github.com/xoofx/markdig/blob/master/src/Markdig.Tests/Specs/AutoLinks.md) of this plugin
+* This feature is disabled by default. You can enable it by `theme.Link.UseAutolinksExtension = true;`
+
+# ExternalProtocols
+* This property describes protocols, which will be considered as external links.
+* Default value is `new List<string> { "http://", "https://", "mailto:", "tel:" };`
+* It's possible to change this by `theme.Link.ExternalProtocols = new List<string> { "myprotocol://" };`
+  * Keep in mind that this settings overrides the default one. You should also keep values `"http://", "https://", "mailto:", "tel:"` there.
+* If link isn't considered as external, `RelativeUrlHost` is added before the link. This property can be set on your MarkdownView instance.
 
 # YouTubePreview
 * This feature can turns YouTube links to clickable preview of video
