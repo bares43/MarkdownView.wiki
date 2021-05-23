@@ -1,6 +1,6 @@
 # ListStyle
 * This class describes behavior of lists.
-* `ListStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]].
+* `ListStyle` inherits from [[MarkdownStyle|Style#markdownstyle]].
 * There are two `ListStyle` properties on `MarkdownTheme`. It's `OrderedList` and `UnorderedList`.
 
 ## Properties
