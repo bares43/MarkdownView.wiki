@@ -5,17 +5,17 @@
 
 ## Properties
 * `Color BackgroundColor`
-* [[MarkdownStyle]] `Paragraph`
-* [[MarkdownStyle]] `Heading1`
-* [[MarkdownStyle]] `Heading2`
-* [[MarkdownStyle]] `Heading3`
-* [[MarkdownStyle]] `Heading4`
-* [[MarkdownStyle]] `Heading5`
-* [[MarkdownStyle]] `Heading6`
-* [[MarkdownStyle]] `Quote`
-* [[MarkdownStyle]] `Separator`
+* [[MarkdownStyle|Style#markdownstyle]] `Paragraph`
+* [[MarkdownStyle|Style#markdownstyle]] `Heading1`
+* [[MarkdownStyle|Style#markdownstyle]] `Heading2`
+* [[MarkdownStyle|Style#markdownstyle]] `Heading3`
+* [[MarkdownStyle|Style#markdownstyle]] `Heading4`
+* [[MarkdownStyle|Style#markdownstyle]] `Heading5`
+* [[MarkdownStyle|Style#markdownstyle]] `Heading6`
+* [[MarkdownStyle|Style#markdownstyle]] `Quote`
+* [[MarkdownStyle|Style#markdownstyle]] `Separator`
 * [[LinkStyle|Link#linkstyle]] `Link`
-* [[MarkdownStyle]] `Code`
+* [[MarkdownStyle|Style#markdownstyle]] `Code`
 * [[ListStyle|List#liststyle]] `OrderedList`
 * [[ListStyle|List#liststyle]] `UnorderedList`
 * `float Margin` - this is margin of whole block which contains rendered markdown, default value is 10
