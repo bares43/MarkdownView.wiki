@@ -1,6 +1,6 @@
 # Basic usage
 
-* You can customize the rendered markdown using theme. Check documenation to see what you can do.
+* You can customize the rendered markdown using [[Theme]]. Check documenation to see what you can do.
 
 ## Using XAML
 
