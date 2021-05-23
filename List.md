@@ -1,5 +1,9 @@
 # ListStyle
-`MarkdownTheme` contains two properties of type `ListStyle`. It´s `OrderedList` and `UnorderedList`. You can various properties here:
+* This class describes behavior of lists.
+* `ListStyle` inherits from [[MarkdownStyle|MarkdownStyle#markdownstyle]].
+* There are two `ListStyle` properties on `MarkdownTheme`. It's `OrderedList` and `UnorderedList`.
+
+## Properties
 * `Indentation` (default: 10) - Left indentation of every item of list.
 * `Spacing` - Space between bullet and content of item
 * `ItemsVerticalSpacing` (default 10) - Vertical spacing between items.
