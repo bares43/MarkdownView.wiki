@@ -4,8 +4,8 @@
 
 # Tap handler
 * There are two ways how the link can be open.
-  * If user taps on block, where is only one link, this link opens directly.
-  * If user taps on block, where is more links, action sheet is open and user can select one link.
+  * If user taps on block, where is only one link, the link opens directly.
+  * If user taps on block, where is more links, action sheet shows and user can select link to open.
 * Default texts in this action sheet are as follows: title is "Open link" and cancel button is "Cancel".
   * It's possible to change these text using `theme.Link.OpenLinkSheetTitle` and `theme.Link.OpenLinkSheetCancel`
   * If your app is multilingual, you can use you `Resources` as well
